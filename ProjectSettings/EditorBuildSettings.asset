@@ -11,4 +11,19 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/CombatScene.unity
     guid: 2dcde7b26ce757240a6c500c9aff08e6
+  - enabled: 1
+    path: Assets/Scenes/minigameScenes/cutting.unity
+    guid: 29300b8e02c2ab64184ea5536f5e6bde
+  - enabled: 1
+    path: Assets/Scenes/minigameScenes/oven.unity
+    guid: b9de048efea3e0b4f863324fb35614cc
+  - enabled: 1
+    path: Assets/Scenes/minigameScenes/rollDough.unity
+    guid: f0b7be07365488548afe354d2d5f1a64
+  - enabled: 1
+    path: Assets/Scenes/minigameScenes/stirring.unity
+    guid: c7d3c6a538c844542afd59780eae522e
+  - enabled: 1
+    path: Assets/Scenes/minigameScenes/stovetopPan.unity
+    guid: cd4a75ec9f27ac245a32d313c96706b1
   m_configObjects: {}
