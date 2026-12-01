@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/minigameScenes/assemble.unity
+    guid: e7013ecc957232441912b01ea3fc2a6a
+  - enabled: 1
     path: Assets/Scenes/minigameScenes/crush.unity
     guid: 95d346122611c384ab6b8127724cbd4e
   - enabled: 1
