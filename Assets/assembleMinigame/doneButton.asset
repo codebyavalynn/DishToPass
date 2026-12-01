@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e66c6366d904e98bc83428217d4fd7, type: 3}
+  m_Name: doneButton
+  m_EditorClassIdentifier: 
+  _data:
+    _json: '{"graph":{"variables":{"Kind":"Flow","collection":{"$content":[],"$version":"A"},"$version":"A"},"controlInputDefinitions":[],"controlOutputDefinitions":[],"valueInputDefinitions":[],"valueOutputDefinitions":[],"title":null,"summary":null,"pan":{"x":399.1999,"y":0.7999954},"zoom":1.0,"elements":[{"coroutine":false,"defaultValues":{},"position":{"x":-204.0,"y":-144.0},"guid":"9e4e8d43-f440-4522-9108-69989da0d3c0","$version":"A","$type":"Unity.VisualScripting.Start"},{"coroutine":false,"defaultValues":{},"position":{"x":-204.0,"y":60.0},"guid":"c0e25cb2-9c6e-4d9e-939e-0a28a9b1f7ff","$version":"A","$type":"Unity.VisualScripting.Update"},{"coroutine":false,"defaultValues":{"target":null},"position":{"x":102.0,"y":-63.0},"guid":"286ef806-261d-4d2f-abf0-8ceaf5359fd5","$version":"A","$type":"Unity.VisualScripting.OnButtonClick","$id":"13"},{"chainable":false,"parameterNames":["sceneName"],"member":{"name":"LoadScene","parameterTypes":["System.String"],"targetType":"UnityEngine.SceneManagement.SceneManager","targetTypeName":"UnityEngine.SceneManagement.SceneManager","$version":"A"},"defaultValues":{"%sceneName":{"$content":"kitchen","$type":"System.String"}},"position":{"x":339.0,"y":-68.0},"guid":"0640cc61-25e0-4de4-9d02-bd6d36051128","$version":"A","$type":"Unity.VisualScripting.InvokeMember","$id":"15"},{"kind":"Application","defaultValues":{"name":{"$content":"cookingStep","$type":"System.String"}},"position":{"x":693.0,"y":-73.0},"guid":"aa04c6dd-2f39-4cc0-b0d8-2cebea70ed40","$version":"A","$type":"Unity.VisualScripting.SetVariable","$id":"19"},{"type":"System.String","value":{"$content":"oven","$type":"System.String"},"defaultValues":{},"position":{"x":547.0,"y":-5.0},"guid":"a3106aeb-9d68-45f8-a42a-e7a60b19e187","$version":"A","$type":"Unity.VisualScripting.Literal","$id":"21"},{"sourceUnit":{"$ref":"13"},"sourceKey":"trigger","destinationUnit":{"$ref":"15"},"destinationKey":"enter","guid":"8c4ded52-1f6f-408c-88e8-3f0169375eb1","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"15"},"sourceKey":"exit","destinationUnit":{"$ref":"19"},"destinationKey":"assign","guid":"c1275473-215b-4fb4-985d-09972d630381","$type":"Unity.VisualScripting.ControlConnection"},{"sourceUnit":{"$ref":"21"},"sourceKey":"output","destinationUnit":{"$ref":"19"},"destinationKey":"input","guid":"9d00ac8c-353a-4ac1-91c7-b12e5f7a9136","$type":"Unity.VisualScripting.ValueConnection"}],"$version":"A"}}'
+    _objectReferences: []
