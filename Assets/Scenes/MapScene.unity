@@ -172,20 +172,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3200100112859985376, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: m_Name
-      value: MapCombatSelection (3)
+      value: Camp
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._json
-      value: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"mapChefIcon","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"newChefPos","value":{"$content":1,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.Transform,
+      value: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"enemyType","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"},{"name":"mapChefIcon","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
         UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"isClickable","value":{"$content":false,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean,
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"secondaryDisable","value":{"$content":2,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"enemyType","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"},{"name":"unlocks","value":{"$content":3,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"secondaryUnlocks","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"unlocks","value":{"$content":1,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.size
-      value: 4
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[0]
@@ -194,11 +192,11 @@ PrefabInstance:
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[1]
       value: 
-      objectReference: {fileID: 166693170}
+      objectReference: {fileID: 948426762}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[2]
       value: 
-      objectReference: {fileID: 1613880148}
+      objectReference: {fileID: 948426762}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[3]
       value: 
@@ -438,6 +436,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 448380926}
   m_CullTransparentMesh: 1
+--- !u!1 &479331861 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3200100112859985376, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+  m_PrefabInstance: {fileID: 499210556}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &499210556
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -488,7 +491,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3200100112859985376, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: m_Name
-      value: MapCombatSelection
+      value: Encounter 1
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._json
@@ -497,14 +500,15 @@ PrefabInstance:
         Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[System.String,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"mapChefIcon","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"newChefPos","value":{"$content":1,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.Transform,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"isClickable","value":{"$content":true,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean,
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"unlocks","value":{"$content":2,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"secondaryUnlocks","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"},{"name":"secondaryDisable","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"isClickable","value":{"$content":false,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"unlocks","value":{"$content":[1],"$type":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.size
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[0]
@@ -513,7 +517,7 @@ PrefabInstance:
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[1]
       value: 
-      objectReference: {fileID: 776571856}
+      objectReference: {fileID: 1649387772}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[2]
       value: 
@@ -578,7 +582,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3200100112859985376, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: m_Name
-      value: MapCombatSelection (1)
+      value: Encounter 2
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._json
@@ -586,14 +590,15 @@ PrefabInstance:
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[System.String,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"mapChefIcon","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"newChefPos","value":{"$content":1,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.Transform,
         UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"isClickable","value":{"$content":false,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean,
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"unlocks","value":{"$content":2,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"secondaryUnlocks","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"},{"name":"secondaryDisable","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"unlocks","value":{"$content":[1],"$type":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.size
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[0]
@@ -602,7 +607,7 @@ PrefabInstance:
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[1]
       value: 
-      objectReference: {fileID: 1867174611}
+      objectReference: {fileID: 2070818625}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[2]
       value: 
@@ -759,20 +764,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3200100112859985376, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: m_Name
-      value: MapCombatSelection (4)
+      value: Hungry Critter Event
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._json
-      value: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"mapChefIcon","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"newChefPos","value":{"$content":1,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.Transform,
+      value: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"enemyType","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"},{"name":"mapChefIcon","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
         UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"isClickable","value":{"$content":false,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean,
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"secondaryDisable","value":{"$content":2,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"enemyType","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"},{"name":"unlocks","value":{"$content":3,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"secondaryUnlocks","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"unlocks","value":{"$content":[1],"$type":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.size
-      value: 4
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[0]
@@ -781,11 +786,11 @@ PrefabInstance:
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[1]
       value: 
-      objectReference: {fileID: 1307674211}
+      objectReference: {fileID: 948426762}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[2]
       value: 
-      objectReference: {fileID: 2073685021}
+      objectReference: {fileID: 948426762}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[3]
       value: 
@@ -944,6 +949,91 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1026147117
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1406962117}
+    m_Modifications:
+    - target: {fileID: 1338200001111696790, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.19
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338200001111696790, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338200001111696790, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338200001111696790, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338200001111696790, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338200001111696790, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338200001111696790, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338200001111696790, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338200001111696790, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1338200001111696790, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3200100112859985376, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: m_Name
+      value: Start
+      objectReference: {fileID: 0}
+    - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: _data._json
+      value: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"enemyType","value":{"$content":[],"$type":"System.Collections.Generic.List`1[[System.String,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[System.String,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"mapChefIcon","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"isClickable","value":{"$content":false,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"unlocks","value":{"$content":[1],"$type":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: _data._objectReferences.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: _data._objectReferences.Array.data[0]
+      value: 
+      objectReference: {fileID: 966049748}
+    - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: _data._objectReferences.Array.data[1]
+      value: 
+      objectReference: {fileID: 479331861}
+    - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+      propertyPath: _data._objectReferences.Array.data[2]
+      value: 
+      objectReference: {fileID: 1649387772}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
 --- !u!1 &1107532920
 GameObject:
   m_ObjectHideFlags: 0
@@ -1133,7 +1223,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3200100112859985376, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: m_Name
-      value: MapCombatSelection (2)
+      value: Encounter 3
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._json
@@ -1141,15 +1231,15 @@ PrefabInstance:
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[System.String,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"mapChefIcon","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"newChefPos","value":{"$content":1,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.Transform,
         UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"isClickable","value":{"$content":false,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean,
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"unlocks","value":{"$content":2,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"secondaryUnlocks","value":{"$content":3,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"secondaryDisable","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"unlocks","value":{"$content":[1,2],"$type":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.size
-      value: 4
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[0]
@@ -1158,11 +1248,11 @@ PrefabInstance:
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[1]
       value: 
-      objectReference: {fileID: 510667146}
+      objectReference: {fileID: 2073685021}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[2]
       value: 
-      objectReference: {fileID: 2073685021}
+      objectReference: {fileID: 1613880148}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[3]
       value: 
@@ -1294,12 +1384,13 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1528445239}
+  - {fileID: 1415649062}
   - {fileID: 776571856}
   - {fileID: 1867174611}
   - {fileID: 510667146}
   - {fileID: 166693170}
   - {fileID: 1307674211}
+  - {fileID: 1528445239}
   - {fileID: 966049750}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1348,6 +1439,11 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 19.000458, y: 9.775925}
   m_EdgeRadius: 0
+--- !u!4 &1415649062 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1338200001111696790, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
+  m_PrefabInstance: {fileID: 1026147117}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1528445239 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1338200001111696790, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
@@ -1570,7 +1666,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3200100112859985376, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: m_Name
-      value: MapCombatSelection (5)
+      value: Boss Encounter
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._json
@@ -1578,13 +1674,15 @@ PrefabInstance:
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[System.String,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"mapChefIcon","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
-        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"newChefPos","value":{"$content":1,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.Transform,
         UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"isClickable","value":{"$content":false,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean,
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"unlocks","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"},{"name":"secondaryUnlocks","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"},{"name":"secondaryDisable","value":null,"typeHandle":{"Identification":null,"$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"unlocks","value":{"$content":[],"$type":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5775461018363169973, guid: 9cfcfd4f32090434c80c43bf3046da83, type: 3}
       propertyPath: _data._objectReferences.Array.data[0]
