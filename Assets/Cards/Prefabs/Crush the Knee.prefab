@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1001 &7846676533873232258
+--- !u!1001 &7151818152652059794
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -10,43 +10,31 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1317281921430359232, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.15
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 1317281921430359232, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.15
-      objectReference: {fileID: 0}
-    - target: {fileID: 1317281921430359232, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.01
-      objectReference: {fileID: 0}
-    - target: {fileID: 1317281921430359232, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.38
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 2633415160177067096, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_Name
-      value: Broadside Smack Variant
+      value: Crush the Knee Variant
       objectReference: {fileID: 0}
     - target: {fileID: 2678505271110427200, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_Text
-      value: Broadside Smack
-      objectReference: {fileID: 0}
-    - target: {fileID: 2678505271110427200, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
-      propertyPath: m_FontData.m_FontSize
-      value: 30
+      value: Crush the Knee
       objectReference: {fileID: 0}
     - target: {fileID: 3952435349031533421, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 0985b0a19504919419ce5a0466bc0dbf, type: 3}
+      objectReference: {fileID: 21300000, guid: 418f16b9b80336c43bca6f6ea148638a, type: 3}
     - target: {fileID: 6501000147411978775, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_Color.b
-      value: 0.6556604
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6501000147411978775, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_Color.g
-      value: 0.8921783
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6501000147411978775, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_Color.r
@@ -54,19 +42,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6620062654228654761, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_Text
-      value: 'Cost 2
+      value: ' Costs 3
 
-        Deal 11 damage to one Monster
+        Deal 12 Damage to one Enemy
 
-        Apply Weakness'
+        Apply 2 Vulnerable
+        and 1 Weakness'
       objectReference: {fileID: 0}
     - target: {fileID: 6651168623654165610, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.09
+      value: 4.09
       objectReference: {fileID: 0}
     - target: {fileID: 6651168623654165610, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.21
+      value: 0.28
       objectReference: {fileID: 0}
     - target: {fileID: 6651168623654165610, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -103,14 +92,16 @@ PrefabInstance:
     - target: {fileID: 7301655064319255124, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: _data._json
       value: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"Attack
-        Damage","value":{"$content":11,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
+        Damage","value":{"$content":12,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Energy
-        Cost","value":{"$content":2,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
+        Cost","value":{"$content":3,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Is
+        Swing Card","value":{"$content":true,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Enemy
-        Status Effect","value":{"$content":["Weakness"],"$type":"System.Collections.Generic.List`1[[System.String,
+        Status Effects","value":{"$content":["2 Vulnerable","1 Weakness"],"$type":"System.Collections.Generic.List`1[[System.String,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[System.String,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Types","value":{"$content":["Swing"],"$type":"System.Collections.Generic.List`1[[System.String,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Types","value":{"$content":[],"$type":"System.Collections.Generic.List`1[[System.String,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[System.String,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'

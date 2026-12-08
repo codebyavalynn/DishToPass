@@ -172,7 +172,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5792570119068172138, guid: eed11c10ea400b5489abfa8272489e80, type: 3}
       propertyPath: m_Name
-      value: Angry Swing Variant
+      value: Angry Swing
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -239,7 +239,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7995070467492726916, guid: 496492508a71980419443f5475ebb777, type: 3}
       propertyPath: m_Name
-      value: Slash Variant
+      value: Slash
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -296,7 +296,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5219456022209613274, guid: 118fbc11a0426ae49a7c6c103eb0468e, type: 3}
       propertyPath: m_Name
-      value: Broadside Smack Variant
+      value: Broadside Smack
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -313,7 +313,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2812772366218444790, guid: a3edfdb70ab5bae4db6c328f03034022, type: 3}
       propertyPath: m_Name
-      value: Parry Variant
+      value: Parry
       objectReference: {fileID: 0}
     - target: {fileID: 6903611602866988996, guid: a3edfdb70ab5bae4db6c328f03034022, type: 3}
       propertyPath: m_LocalPosition.x
@@ -665,7 +665,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8032422752878253805, guid: 0d65ef7fecd5f7346974405fee358d30, type: 3}
       propertyPath: m_Name
-      value: Weave Variant
+      value: Weave
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -732,7 +732,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5667711986692975726, guid: 5f4d2047e63997a498d341345b8f125e, type: 3}
       propertyPath: m_Name
-      value: Defend Variant
+      value: Defend
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -794,7 +794,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7011050520085324078, guid: 3baca169d0e3ad04cbd2425a137d528a, type: 3}
       propertyPath: m_Name
-      value: Deep Breath Variant
+      value: Deep Breath
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -816,20 +816,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 118216612262645040, guid: 7f99979844effd34bb9e59c0e7e715e3, type: 3}
       propertyPath: m_Name
-      value: Worthy Adversary Variant
-      objectReference: {fileID: 0}
-    - target: {fileID: 4646739391616838460, guid: 7f99979844effd34bb9e59c0e7e715e3, type: 3}
-      propertyPath: _data._json
-      value: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"Attack
-        Damage","value":{"$content":1,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Energy
-        Cost","value":{"$content":0,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Defense","value":{"$content":4,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Types","value":{"$content":["Follow
-        Up","Swing"],"$type":"System.Collections.Generic.List`1[[System.String, mscorlib,
-        Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[System.String,
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+      value: Worthy Adversary
       objectReference: {fileID: 0}
     - target: {fileID: 8747550531388298498, guid: 7f99979844effd34bb9e59c0e7e715e3, type: 3}
       propertyPath: m_LocalPosition.x
@@ -965,7 +952,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3651024674160499988, guid: ea86652fbfcb52b4fa0a4a1c3244f9f3, type: 3}
       propertyPath: m_Name
-      value: Best Defense Variant
+      value: Best Defense
       objectReference: {fileID: 0}
     - target: {fileID: 5363079232104629542, guid: ea86652fbfcb52b4fa0a4a1c3244f9f3, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1289,7 +1276,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5173397462320132298, guid: e3932427e08d8724ebe27798fb929da6, type: 3}
       propertyPath: m_Name
-      value: Crush the Knee Variant
+      value: Crush the Knee
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1346,7 +1333,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7807601918942401875, guid: 92ed7710409e11a4bb63095bac4b1f17, type: 3}
       propertyPath: m_Name
-      value: Perfect Form Variant
+      value: Perfect Form
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1715,7 +1702,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4450149600896403181, guid: 008968adfdc69a64583434b4b8b2290a, type: 3}
       propertyPath: m_Name
-      value: Trip Variant
+      value: Trip
       objectReference: {fileID: 0}
     - target: {fileID: 4973219488810671839, guid: 008968adfdc69a64583434b4b8b2290a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1787,7 +1774,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1133220711151634775, guid: dc68f68497d8040438ff1727c79525f7, type: 3}
       propertyPath: m_Name
-      value: Veteran Fighter Variant
+      value: Veteran Fighter
       objectReference: {fileID: 0}
     - target: {fileID: 8609885809871802725, guid: dc68f68497d8040438ff1727c79525f7, type: 3}
       propertyPath: m_LocalPosition.x
