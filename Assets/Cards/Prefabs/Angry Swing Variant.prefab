@@ -32,6 +32,18 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: e5180a38e597ed84b83d917c90c12067, type: 3}
+    - target: {fileID: 6501000147411978775, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6501000147411978775, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6501000147411978775, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6620062654228654761, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_Text
       value: 'Cost 1
@@ -42,11 +54,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6651168623654165610, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.05
+      value: -12.09
       objectReference: {fileID: 0}
     - target: {fileID: 6651168623654165610, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.14
+      value: -1.59
       objectReference: {fileID: 0}
     - target: {fileID: 6651168623654165610, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -58,15 +70,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6651168623654165610, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 6651168623654165610, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 6651168623654165610, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 6651168623654165610, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -91,7 +103,12 @@ PrefabInstance:
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Is
         Swing Card","value":{"$content":true,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Player
-        Status Effect","value":{"$content":"Vulnerable","$type":"System.String"},"typeHandle":{"Identification":"System.String,
+        Status Effects","value":{"$content":["Vulnerable"],"$type":"System.Collections.Generic.List`1[[System.String,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[System.String,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Types","value":{"$content":[],"$type":"System.Collections.Generic.List`1[[System.String,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[System.String,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
       objectReference: {fileID: 0}
     m_RemovedComponents: []

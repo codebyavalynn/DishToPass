@@ -28,6 +28,18 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: 1994cda0557b87249a0b51bf906e9547, type: 3}
+    - target: {fileID: 6501000147411978775, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
+      propertyPath: m_Color.b
+      value: 0.990566
+      objectReference: {fileID: 0}
+    - target: {fileID: 6501000147411978775, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
+      propertyPath: m_Color.g
+      value: 0.9865677
+      objectReference: {fileID: 0}
+    - target: {fileID: 6501000147411978775, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
+      propertyPath: m_Color.r
+      value: 0.7896493
+      objectReference: {fileID: 0}
     - target: {fileID: 6620062654228654761, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_Text
       value: 'Cost 1
@@ -38,11 +50,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6651168623654165610, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.022448
+      value: 4.13
       objectReference: {fileID: 0}
     - target: {fileID: 6651168623654165610, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.045123
+      value: 5.05
       objectReference: {fileID: 0}
     - target: {fileID: 6651168623654165610, guid: a3a71b0a3e0860b469b629da3d7a0db3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -83,9 +95,13 @@ PrefabInstance:
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Energy
         Cost","value":{"$content":1,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Enemy
-        Status Effect","value":{"$content":"Vulnerable","$type":"System.String"},"typeHandle":{"Identification":"System.String,
-        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Is
-        Follow Up Card","value":{"$content":true,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean,
+        Status Effects","value":{"$content":["Vulnerable"],"$type":"System.Collections.Generic.List`1[[System.String,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[System.String,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"Types","value":{"$content":["Follow
+        Up"],"$type":"System.Collections.Generic.List`1[[System.String, mscorlib,
+        Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"},"typeHandle":{"Identification":"System.Collections.Generic.List`1[[System.String,
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],
         mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
       objectReference: {fileID: 0}
     m_RemovedComponents: []
